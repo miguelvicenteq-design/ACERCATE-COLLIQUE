@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acércate Collique · Minimarket</title>
+  <meta name="description" content="Sistema de ventas e inventario del minimarket Acércate Collique">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Pantalla de inicio de sesión (se muestra cuando no hay sesión) -->
+  <div id="login-screen" class="hidden"></div>
+
+  <!-- Aplicación principal (se muestra con sesión iniciada) -->
+  <div id="app" class="hidden">
+    <header class="topbar">
+      <div class="brand">
+        <img class="logo-img logo-header" src="" alt="Acércate Collique">
+        <div>
+          <span id="marca-texto">Acércate Collique</span>
+          <small id="lema-texto">Buscamos lo mejor para ti</small>
+        </div>
+      </div>
+      <div class="user-box">
+        <span id="usuario-info"></span>
+        <button class="btn btn-sm btn-ghost" data-action="logout">🚪 Salir</button>
+      </div>
+    </header>
+    <div class="layout">
+      <nav class="sidebar" id="menu" aria-label="Menú principal"></nav>
+      <main class="main" id="main"></main>
+    </div>
+  </div>
+
+  <!-- Contenedores de superposición -->
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+  <div id="confetti-root"></div>
+
+  <!-- Scripts en orden de dependencia -->
+  <script src="js/config.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages-catalogo.js"></script>
+  <script src="js/pages-caja.js"></script>
+  <script src="js/pages-extra.js"></script>
+</body>
+</html>
