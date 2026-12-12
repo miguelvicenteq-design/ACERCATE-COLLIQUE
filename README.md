@@ -72,8 +72,5 @@ Los scripts se cargan en ese orden desde `index.html`; mantén el orden si agreg
 
 ## 🛠️ Tecnologías
 
-HTML5 · CSS3 · JavaScript (ES6+) · localStorage · IndexedDB
 
 ## 📄 Licencia
-
-Agrega aquí la licencia que prefieras (por ejemplo MIT) o déjalo como proyecto académico/personal.
